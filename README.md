@@ -184,7 +184,7 @@ or whatever you choose to set these ports to.
 - [Readarr](https://wiki.servarr.com/en/readarr)
 - [Bazarr](https://wiki.bazarr.media/)
 - [Prowlarr](https://wiki.servarr.com/en/prowlarr)
-- [Maintainerr](https://github.com/jorenn92/Maintainerr/blob/main/docs/2-getting-started/1-installation/Installation.md)
+- [Maintainerr](https://docs.maintainerr.info/installation/)
 - [qBittorrent](https://github.com/linuxserver/docker-qbittorrent)
 - [VueTorrent](https://github.com/WDaan/VueTorrent) Alternative look for qBittorrent WebUI (Optional)
 - [Dash](https://getdashdot.com/docs/install)
